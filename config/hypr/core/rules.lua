@@ -4,6 +4,7 @@
 hl.layer_rule({ match = { namespace = "swaync-notification-window" }, animation = "slide top" })
 hl.layer_rule({ match = { namespace = "swaync-control-center" }, animation = "slide right" })
 hl.layer_rule({ match = { namespace = "walker" }, animation = "fade" })
+hl.layer_rule({ match = { namespace = "ghostty-quick" }, animation = "slide bottom" })
 hl.layer_rule({ match = { namespace = "selection" }, no_anim = true }) -- slurp selection layer
 -- Vicinae
 hl.layer_rule({ match = { namespace = "vicinae" }, name = "vicinae-blur", blur = true, ignore_alpha = 0 })

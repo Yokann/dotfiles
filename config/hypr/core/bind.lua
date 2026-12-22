@@ -1,5 +1,6 @@
 local lib = require("lib")
 hl.bind(MainMod .. " + G", lib.exec(Terminal))
+hl.bind(MainMod .. " + SHIFT + G", lib.exec("ghostty +toggle-quick-terminal"))
 hl.bind(MainMod .. " + Q", hl.dsp.window.close())
 hl.bind(MainMod .. " + space", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(MainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle", mode = "maximized" }))

@@ -1,0 +1,24 @@
+theme = Catppuccin Macchiato
+background-opacity = 0.9
+background-blur = true
+font-family = FiraCode Nerd Font
+font-size = 11
+window-padding-x = 8
+window-padding-y = 4
+window-decoration = true
+cursor-style = block
+cursor-style-blink = false
+scrollback-limit = 100000
+
+link-previews = false
+quit-after-last-window-closed = true
+quit-after-last-window-closed-delay = 10m
+
+quick-terminal-size = 40%
+quick-terminal-position = bottom
+quick-terminal-screen = mouse
+
+# Hyprland
+quick-terminal-animation-duration = 0
+gtk-quick-terminal-layer = overlay
+gtk-quick-terminal-namespace = ghostty-quick
